@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My STEM Journey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf6f0;
+            text-align: center;
+            padding: 40px;
+        }
+        .card {
+            background-color: white;
+            padding: 30px;
+            margin: auto;
+            width: 60%;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #6b3e26;
+        }
+        .highlight {
+            color: #8b4513;
+            font-weight: bold;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1> Welcome to My Personal Website 🌟</h1>
+    
+    <p>Hello! I am a <span class="highlight">STEM student from Fortitude - LNCHS</span>.</p>
+    
+    <h2> My Favorite Food</h2>
+    <p>Anything that is chocolate! 🍫</p>
+    
+    <h2> My Favorite Bible Verse</h2>
+    <p><em>Matthew 6:34</em></p>
+    <p>
+    “Therefore do not worry about tomorrow, for tomorrow will worry about itself. 
+    Each day has enough trouble of its own.”
+    </p>
+</div>
+
+<footer>
+    Made with 🤍 by a STEM dreamer
+</footer>
+
+</body>
+</html>
